@@ -1,6 +1,6 @@
 # Tracebit
 
-![Python](https://img.shields.io/badge/Python-3.12%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
+![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
 A local educational file inspection utility for examining file integrity signals. Developed by [wqzx0](https://github.com/wqzx0).
 
@@ -12,7 +12,9 @@ A local educational file inspection utility for examining file integrity signals
 
 ## Quick start
 
-Requires Python 3.12+; standard library only.
+Recommended interpreter: Python 3.15.3 (`.python-version`).
+
+Requires Python 3.15+; standard library only.
 
 ```bash
 git clone https://github.com/wqzx0/tracebit.git
